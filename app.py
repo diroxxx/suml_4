@@ -38,14 +38,6 @@ def main():
         st.header("Wynik:")
         survival_str = "Przeżyjesz" if survival[0] == 1 else "Nie przeżyjesz"
         st.text(survival_str)
-        st.text("Prawdopodobieństwo przeżycia: {:.2f}%".format(s_confidence[0][1] * 100))
-        st.text("Prawdopodobieństwo śmierci: {:.2f}%".format(s_confidence[0][0] * 100))
-
-    # with prediction:
-    #     st.header("Wynik:")
-    #     survival_str = "Przeżyjesz" if survival[0] == 1 else "Nie przeżyjesz"
-    #     st.subheader(survival_str)
-    #     st.subheader("Pewność: {:.2f}%".format(s_confidence[0][survival][0] * 100))
 
 if __name__ == '__main__':
     main()
